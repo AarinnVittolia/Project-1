@@ -1,10 +1,8 @@
 QParking Project - Milestone 1
 
-Group Members:
+Group Members(Worked solo):
 1. Aarinn Vittolia
-2. 
-3. 
-4. 
+   
 Project Description:
 This project simulates a valet parking system called QParking. For Milestone 1, the program reads the configuration file, loads the initial garage occupancy and customer information, initializes the parking system, and displays the initial parking lot layout.
 
